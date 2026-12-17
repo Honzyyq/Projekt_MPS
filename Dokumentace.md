@@ -20,9 +20,9 @@ Problémy a řešení: Hodně potíži jsem musel řešit, když jsem si nevšim
 
 Video s kompletním vysvětlením funkčnosti : (DODELAT!)
 
-Statistiky: Celý level obsahuje 14 609 objektů
-            Na tvorbě jsem strávil přibližně 35 hodin, přičemž tak polovinu na animacích a grafice
-            Počet triggerů je cca 200
+Statistiky: Celý level obsahuje 14 609 objektů. 
+            Na tvorbě jsem strávil přibližně 35 hodin, přičemž tak polovinu na animacích a grafice. 
+            Počet triggerů je cca 200. 
 
             
 Po vánocích vám mohu hru dát zahrát :)
