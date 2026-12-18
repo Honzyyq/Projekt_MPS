@@ -25,4 +25,6 @@ Statistiky: Celý level obsahuje 14 609 objektů.
             Počet triggerů je cca 200. 
 
             
-Po vánocích vám mohu hru dát zahrát :)
+Po vánocích vám rád donesu hru dát zahrát :)
+
+Citovat nemám koho, celý projekt jsem udělal totiž sám :)
